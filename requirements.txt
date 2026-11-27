@@ -1,0 +1,6 @@
+pytesseract
+pillow
+imagehash
+watchdog
+requests
+numpy
